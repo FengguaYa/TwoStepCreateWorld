@@ -17,13 +17,13 @@ config="twostepcreateworld.mixins.json"
 [[dependencies.twostepcreateworld]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0,26.4)"
+versionRange="[26.4.0.0-beta,26.5)"
 ordering="NONE"
 side="CLIENT"
 
 [[dependencies.twostepcreateworld]]
 modId="minecraft"
 type="required"
-versionRange="[26.3,26.4)"
+versionRange="[26.4,26.5)"
 ordering="NONE"
 side="CLIENT"
